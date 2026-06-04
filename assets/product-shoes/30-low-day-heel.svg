@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+  <title id="title">Low Day Heel</title>
+  <desc id="desc">Low heel designed for professional days when comfort matters as much ...</desc>
+  <rect width="700" height="700" fill="#f3f7f8"/>
+  <circle cx="560" cy="130" r="88" fill="#c5dfe4" opacity="0.7"/>
+  <circle cx="126" cy="568" r="116" fill="#c5dfe4" opacity="0.45"/>
+  <g fill="none" stroke="#2f7280" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M122 420 C218 405 324 395 447 318 C472 304 498 318 505 344 C470 390 419 424 350 445 L126 452 Z"/><path d="M440 345 L481 478 L449 478 L407 375 Z"/><path d="M135 452 L357 452"/>
+  </g>
+  <g fill="#1f2a2d">
+    <text x="58" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600">Low Day Heel</text>
+    <text x="60" y="132" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">Ladies Office wear</text>
+  </g>
+  <text x="60" y="622" font-family="Arial, sans-serif" font-size="17" fill="#1f2a2d" opacity="0.72">Low heel designed for professional days when comfort matters as much ...</text>
+</svg>

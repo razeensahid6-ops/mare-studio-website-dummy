@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+  <title id="title">Tailored Ankle Boot</title>
+  <desc id="desc">Sleek ankle boot with a modest heel for trousers, suits, and midi ski...</desc>
+  <rect width="700" height="700" fill="#f4f7f5"/>
+  <circle cx="560" cy="130" r="88" fill="#c7d7ce" opacity="0.7"/>
+  <circle cx="126" cy="568" r="116" fill="#c7d7ce" opacity="0.45"/>
+  <g fill="none" stroke="#3f6b56" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M190 180 L338 180 L354 340 C422 350 476 380 510 428 C390 465 254 468 126 438 C139 386 178 356 226 344 Z"/><path d="M201 185 L338 185 L338 252 L210 252 Z"/><path d="M132 438 C235 459 392 456 510 428"/>
+  </g>
+  <g fill="#202923">
+    <text x="58" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600">Tailored Ankle Boot</text>
+    <text x="60" y="132" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">Ladies Office wear</text>
+  </g>
+  <text x="60" y="622" font-family="Arial, sans-serif" font-size="17" fill="#202923" opacity="0.72">Sleek ankle boot with a modest heel for trousers, suits, and midi ski...</text>
+</svg>

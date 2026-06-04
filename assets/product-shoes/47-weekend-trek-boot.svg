@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+  <title id="title">Weekend Trek Boot</title>
+  <desc id="desc">Rugged casual boot for travel, outdoor weekends, and heavier denim lo...</desc>
+  <rect width="700" height="700" fill="#f6f3f8"/>
+  <circle cx="560" cy="130" r="88" fill="#d8d0e8" opacity="0.7"/>
+  <circle cx="126" cy="568" r="116" fill="#d8d0e8" opacity="0.45"/>
+  <g fill="none" stroke="#6d5b96" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M190 180 L338 180 L354 340 C422 350 476 380 510 428 C390 465 254 468 126 438 C139 386 178 356 226 344 Z"/><path d="M201 185 L338 185 L338 252 L210 252 Z"/><path d="M132 438 C235 459 392 456 510 428"/>
+  </g>
+  <g fill="#25222d">
+    <text x="58" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600">Weekend Trek Boot</text>
+    <text x="60" y="132" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">Men&apos;s Casual wear</text>
+  </g>
+  <text x="60" y="622" font-family="Arial, sans-serif" font-size="17" fill="#25222d" opacity="0.72">Rugged casual boot for travel, outdoor weekends, and heavier denim lo...</text>
+</svg>

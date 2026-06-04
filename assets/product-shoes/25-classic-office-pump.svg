@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+  <title id="title">Classic Office Pump</title>
+  <desc id="desc">Mid-height pump with a padded insole for polished full-day office wear.</desc>
+  <rect width="700" height="700" fill="#f8f6f1"/>
+  <circle cx="560" cy="130" r="88" fill="#d8c4ac" opacity="0.7"/>
+  <circle cx="126" cy="568" r="116" fill="#d8c4ac" opacity="0.45"/>
+  <g fill="none" stroke="#9a633d" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M122 420 C218 405 324 395 447 318 C472 304 498 318 505 344 C470 390 419 424 350 445 L126 452 Z"/><path d="M440 345 L481 478 L449 478 L407 375 Z"/><path d="M135 452 L357 452"/>
+  </g>
+  <g fill="#25231f">
+    <text x="58" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600">Classic Office Pump</text>
+    <text x="60" y="132" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">Ladies Office wear</text>
+  </g>
+  <text x="60" y="622" font-family="Arial, sans-serif" font-size="17" fill="#25231f" opacity="0.72">Mid-height pump with a padded insole for polished full-day office wear.</text>
+</svg>

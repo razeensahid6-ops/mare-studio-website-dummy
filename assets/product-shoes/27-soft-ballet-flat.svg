@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+  <title id="title">Soft Ballet Flat</title>
+  <desc id="desc">Comfortable flat with a neat rounded toe for desk days and commuting.</desc>
+  <rect width="700" height="700" fill="#f7f2f5"/>
+  <circle cx="560" cy="130" r="88" fill="#e5c9d5" opacity="0.7"/>
+  <circle cx="126" cy="568" r="116" fill="#e5c9d5" opacity="0.45"/>
+  <g fill="none" stroke="#9a526d" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 421 C204 378 350 377 506 418 C493 454 463 468 414 468 L139 468 C118 459 111 443 118 421 Z"/><path d="M173 416 C248 436 347 438 455 420"/>
+  </g>
+  <g fill="#2a2428">
+    <text x="58" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600">Soft Ballet Flat</text>
+    <text x="60" y="132" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">Ladies Office wear</text>
+  </g>
+  <text x="60" y="622" font-family="Arial, sans-serif" font-size="17" fill="#2a2428" opacity="0.72">Comfortable flat with a neat rounded toe for desk days and commuting.</text>
+</svg>

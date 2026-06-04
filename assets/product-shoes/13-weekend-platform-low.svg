@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+  <title id="title">Weekend Platform Low</title>
+  <desc id="desc">Low platform sneaker that pairs neatly with denim, linen, and casual ...</desc>
+  <rect width="700" height="700" fill="#f8f4ed"/>
+  <circle cx="560" cy="130" r="88" fill="#e1d0ad" opacity="0.7"/>
+  <circle cx="126" cy="568" r="116" fill="#e1d0ad" opacity="0.45"/>
+  <g fill="none" stroke="#8a6f3f" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M112 409 C188 370 299 362 400 392 C458 409 500 427 528 456 C391 478 241 477 105 450 C99 434 101 420 112 409 Z"/><path d="M168 400 C241 424 348 428 472 411"/><path d="M224 379 L260 419 M280 375 L318 420 M337 382 L374 423"/>
+  </g>
+  <g fill="#27231d">
+    <text x="58" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600">Weekend Platform Low</text>
+    <text x="60" y="132" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">Ladies Casual wear</text>
+  </g>
+  <text x="60" y="622" font-family="Arial, sans-serif" font-size="17" fill="#27231d" opacity="0.72">Low platform sneaker that pairs neatly with denim, linen, and casual ...</text>
+</svg>

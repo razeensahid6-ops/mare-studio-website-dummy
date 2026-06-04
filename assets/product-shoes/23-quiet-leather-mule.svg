@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+  <title id="title">Quiet Leather Mule</title>
+  <desc id="desc">Slip-on leather mule with a refined shape for smart weekday dressing.</desc>
+  <rect width="700" height="700" fill="#f6f3f8"/>
+  <circle cx="560" cy="130" r="88" fill="#d8d0e8" opacity="0.7"/>
+  <circle cx="126" cy="568" r="116" fill="#d8d0e8" opacity="0.45"/>
+  <g fill="none" stroke="#6d5b96" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 421 C204 378 350 377 506 418 C493 454 463 468 414 468 L139 468 C118 459 111 443 118 421 Z"/><path d="M173 416 C248 436 347 438 455 420"/>
+  </g>
+  <g fill="#25222d">
+    <text x="58" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600">Quiet Leather Mule</text>
+    <text x="60" y="132" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">Ladies Office wear</text>
+  </g>
+  <text x="60" y="622" font-family="Arial, sans-serif" font-size="17" fill="#25222d" opacity="0.72">Slip-on leather mule with a refined shape for smart weekday dressing.</text>
+</svg>

@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+  <title id="title">Monk Strap Dress Shoe</title>
+  <desc id="desc">Single-strap leather dress shoe for sharp office and formal occasions.</desc>
+  <rect width="700" height="700" fill="#f7f2f5"/>
+  <circle cx="560" cy="130" r="88" fill="#e5c9d5" opacity="0.7"/>
+  <circle cx="126" cy="568" r="116" fill="#e5c9d5" opacity="0.45"/>
+  <g fill="none" stroke="#9a526d" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M112 421 C182 383 284 370 392 388 C452 398 495 417 526 449 C402 474 256 475 110 454 C105 443 106 432 112 421 Z"/><path d="M176 410 C237 435 341 438 461 421"/><path d="M243 391 L270 427 M286 389 L314 428 M330 391 L356 427"/>
+  </g>
+  <g fill="#2a2428">
+    <text x="58" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600">Monk Strap Dress Shoe</text>
+    <text x="60" y="132" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">Men&apos;s Office wear</text>
+  </g>
+  <text x="60" y="622" font-family="Arial, sans-serif" font-size="17" fill="#2a2428" opacity="0.72">Single-strap leather dress shoe for sharp office and formal occasions.</text>
+</svg>
